@@ -1,0 +1,27 @@
+title: "Agent Evals – Copilot Studio Edition"
+description: "Evaluation frameworks for AI agents built with Microsoft Copilot Studio, adapted from OpenAI's frontier-evals benchmarks."
+baseurl: ""
+url: ""
+theme: minima
+
+# Navigation
+header_pages:
+  - index.md
+  - getting-started.md
+  - evaluation-standards.md
+  - copilot-studio-integration.md
+
+# Markdown
+markdown: kramdown
+highlighter: rouge
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclude non-docs files from build
+exclude:
+  - "*.gemspec"
+  - Gemfile
+  - Gemfile.lock
